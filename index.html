@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Vladislav Iarygin (VladLerkin) — Open-Source Projects &amp; Portfolio</title>
-  <meta name="description" content="Open-source software projects by Vladislav Iarygin (VladLerkin): Chat Poster, Hirify Analytics, Job Filter, Job Auto Applier, AI Interview, Family Tree Editor, and backend microservices." />
+  <meta name="description" content="Open-source software projects by Vladislav Iarygin (VladLerkin): Chat Poster, Hirify Analytics, Job Filter, Job Auto Applier, AI Interview, and Family Tree Editor." />
   <meta name="keywords" content="Vladislav Iarygin, VladLerkin, Kotlin Multiplatform, Compose Multiplatform, Chat Poster, Hirify Analytics, Job Filter, Job Auto Applier, AI Interview, Family Tree Editor, open source, GitHub Pages" />
   <meta name="author" content="Vladislav Iarygin (VladLerkin)" />
   <meta name="robots" content="index, follow" />
@@ -196,6 +196,17 @@
       color: #fff;
     }
 
+    .btn-donate {
+      background: #f57507;
+      border-color: transparent;
+      color: #ffffff;
+    }
+
+    .btn-donate:hover {
+      background: #dc6604;
+      color: #ffffff;
+    }
+
     section {
       margin-bottom: 48px;
     }
@@ -290,39 +301,6 @@
       color: var(--green);
     }
 
-    .compact-list {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 12px;
-    }
-
-    .compact-item {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 14px 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .compact-item .top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .compact-item a {
-      font-weight: 600;
-      font-size: 0.98rem;
-    }
-
-    .compact-item p {
-      color: var(--muted);
-      font-size: 0.86rem;
-    }
-
     footer {
       text-align: center;
       color: var(--muted);
@@ -343,6 +321,7 @@
       <div class="header-actions">
         <a class="btn btn-primary" href="https://github.com/VladLerkin" target="_blank" rel="noopener">GitHub Profile</a>
         <a class="btn" href="https://vladlerkin.github.io/chat-poster/">Chat Poster App</a>
+        <a class="btn btn-donate" href="https://www.donationalerts.com/r/vladlerkin" target="_blank" rel="noopener">&#10084;&#65039; Support on DonationAlerts</a>
       </div>
     </header>
 
@@ -481,55 +460,11 @@
           </article>
         </div>
       </section>
-
-      <section aria-labelledby="more-heading">
-        <h2 class="section-title" id="more-heading">Earlier &amp; Backend Projects</h2>
-        <div class="compact-list">
-          <div class="compact-item">
-            <div class="top">
-              <a href="https://github.com/VladLerkin/Web-chat-app-sample-app" target="_blank" rel="noopener">Web-chat-app-sample-app</a>
-              <span class="tag">Java</span>
-            </div>
-            <p>Scalable real-time chat sample built with Spring, WebSockets, Cassandra, Redis, and RabbitMQ.</p>
-          </div>
-
-          <div class="compact-item">
-            <div class="top">
-              <a href="https://github.com/VladLerkin/equipment-backend" target="_blank" rel="noopener">equipment-backend</a>
-              <span class="tag">Java</span>
-            </div>
-            <p>Spring Boot REST backend for equipment management.</p>
-          </div>
-
-          <div class="compact-item">
-            <div class="top">
-              <a href="https://github.com/VladLerkin/equipment-frontend" target="_blank" rel="noopener">equipment-frontend</a>
-              <span class="tag">JavaScript</span>
-            </div>
-            <p>React frontend paired with the Spring Boot equipment backend.</p>
-          </div>
-
-          <div class="compact-item">
-            <div class="top">
-              <a href="https://github.com/VladLerkin/payment-gprc" target="_blank" rel="noopener">payment-gprc</a>
-              <span class="tag">Java</span>
-            </div>
-            <p>gRPC-based payment service prototype in Java.</p>
-          </div>
-
-          <div class="compact-item">
-            <div class="top">
-              <a href="https://github.com/VladLerkin/librarian" target="_blank" rel="noopener">librarian</a>
-              <span class="tag">Java</span>
-            </div>
-            <p>Java library management application.</p>
-          </div>
-        </div>
-      </section>
     </main>
 
     <footer>
-      &copy; 2026 Vladislav Iarygin (<a href="https://github.com/VladLerkin" target="_blank" rel="noopener">@VladLerkin</a>)
+      &copy; 2026 Vladislav Iarygin (<a href="https://github.com/VladLerkin" target="_blank" rel="noopener">@VladLerkin</a>) &middot;
+      <a href="https://www.donationalerts.com/r/vladlerkin" target="_blank" rel="noopener">Support on DonationAlerts &#10084;&#65039;</a>
     </footer>
   </div>
 </body>
