@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vladislav Iarygin (VladLerkin) — Open-Source Projects &amp; Portfolio</title>
+  <meta name="description" content="Open-source software projects by Vladislav Iarygin (VladLerkin): Chat Poster, Hirify Analytics, Job Filter, Job Auto Applier, AI Interview, Family Tree Editor, and backend microservices." />
+  <meta name="keywords" content="Vladislav Iarygin, VladLerkin, Kotlin Multiplatform, Compose Multiplatform, Chat Poster, Hirify Analytics, Job Filter, Job Auto Applier, AI Interview, Family Tree Editor, open source, GitHub Pages" />
+  <meta name="author" content="Vladislav Iarygin (VladLerkin)" />
+  <meta name="robots" content="index, follow" />
+  <meta name="google-site-verification" content="ZrnS8WNjIGjsLw68hrQuG3UxQF6zfqWV7uTOJsyU1FY" />
+  <meta name="yandex-verification" content="4e6c457e53fba712" />
+  <link rel="canonical" href="https://vladlerkin.github.io/" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vladlerkin.github.io/" />
+  <meta property="og:title" content="Vladislav Iarygin (VladLerkin) — Projects &amp; Open Source" />
+  <meta property="og:description" content="Cross-platform apps, AI tools, and backend projects built with Kotlin Multiplatform, Go, Python, TypeScript, and Java." />
+  <meta property="og:site_name" content="VladLerkin" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Vladislav Iarygin (VladLerkin) — Open-Source Projects" />
+  <meta name="twitter:description" content="Chat Poster, Hirify Analytics, Job Filter, Job Auto Applier, AI Interview, Family Tree Editor, and more." />
+
+  <!-- Schema.org: Person + ItemList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://vladlerkin.github.io/",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Vladislav Iarygin",
+      "alternateName": "VladLerkin",
+      "url": "https://github.com/VladLerkin",
+      "sameAs": [
+        "https://github.com/VladLerkin"
+      ]
+    },
+    "hasPart": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Chat Poster",
+        "url": "https://vladlerkin.github.io/chat-poster/",
+        "codeRepository": "https://github.com/VladLerkin/chat-poster",
+        "description": "Personal cross-platform multi-messenger broadcaster for Telegram, WhatsApp & MAX built with Kotlin Multiplatform and pure Go."
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Hirify Analytics",
+        "codeRepository": "https://github.com/VladLerkin/hirify-analytics",
+        "description": "Cross-platform HR & job market analytics platform with interactive dashboards, trend comparisons, and AI voice filtering."
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Job Filter",
+        "codeRepository": "https://github.com/VladLerkin/job-filter",
+        "description": "AI assistant for senior devs: multi-board scraping, LLM enrichment, strict geo/remote eligibility checks & personalized skills matrix scoring."
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Job Auto Applier",
+        "codeRepository": "https://github.com/VladLerkin/job-auto-applier",
+        "description": "AI-powered job application autofiller built with Playwright, Chrome Extension, and Gemini AI."
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "AI Interview",
+        "codeRepository": "https://github.com/VladLerkin/ai-interview",
+        "description": "Interactive AI interview simulator with a 3D avatar, real-time voice & lip-sync, LangGraph workflows, and resume-tailored questions."
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Family Tree Editor",
+        "codeRepository": "https://github.com/VladLerkin/family-tree-editor",
+        "description": "Cross-platform family tree editor & genealogy assistant with interactive tree visualization and autonomous AI research."
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0b1020;
+      --surface: #131a2e;
+      --surface-2: #1a233d;
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #eef2ff;
+      --muted: #9aa7c7;
+      --accent: #4f8cff;
+      --accent-hover: #6aa0ff;
+      --green: #34d399;
+      --orange: #f59e0b;
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top center, #142042 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 52px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(79, 140, 255, 0.14);
+      border: 1px solid rgba(79, 140, 255, 0.35);
+      color: #a9c7ff;
+      font-size: 0.85rem;
+      font-weight: 500;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+
+    .subtitle {
+      max-width: 680px;
+      margin: 0 auto 24px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .header-actions {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn:hover {
+      background: var(--surface-2);
+      border-color: rgba(255, 255, 255, 0.22);
+      color: var(--text);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      border-color: transparent;
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      color: #fff;
+    }
+
+    section {
+      margin-bottom: 48px;
+    }
+
+    .section-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .card:hover {
+      border-color: rgba(79, 140, 255, 0.45);
+      transform: translateY(-2px);
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      font-weight: 650;
+    }
+
+    .lang {
+      font-size: 0.78rem;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(52, 211, 153, 0.12);
+      color: var(--green);
+      border: 1px solid rgba(52, 211, 153, 0.3);
+      white-space: nowrap;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 16px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+
+    .tag {
+      font-size: 0.76rem;
+      color: #c5d1ef;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+
+    .card-links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+      font-weight: 500;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    .card-links a.live {
+      color: var(--green);
+    }
+
+    .compact-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+    }
+
+    .compact-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .compact-item .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .compact-item a {
+      font-weight: 600;
+      font-size: 0.98rem;
+    }
+
+    .compact-item p {
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">Open-Source Portfolio &middot; VladLerkin</div>
+      <h1>Vladislav Iarygin</h1>
+      <p class="subtitle">
+        Cross-platform applications, AI-powered developer tools, and distributed backend systems built with Kotlin Multiplatform, Go, Python, TypeScript, and Java.
+      </p>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://github.com/VladLerkin" target="_blank" rel="noopener">GitHub Profile</a>
+        <a class="btn" href="https://vladlerkin.github.io/chat-poster/">Chat Poster App</a>
+      </div>
+    </header>
+
+    <main>
+      <section aria-labelledby="featured-heading">
+        <h2 class="section-title" id="featured-heading">Featured Projects</h2>
+        <div class="grid">
+          <article class="card">
+            <div>
+              <div class="card-header">
+                <h3>Chat Poster</h3>
+                <span class="lang">Kotlin / Go</span>
+              </div>
+              <p>
+                Personal cross-platform multi-messenger broadcaster for Telegram, WhatsApp &amp; MAX — write a post once with photos and videos and send it to custom audience groups. Local-first desktop and Android app.
+              </p>
+              <div class="tags">
+                <span class="tag">Kotlin Multiplatform</span>
+                <span class="tag">Pure Go</span>
+                <span class="tag">Telegram</span>
+                <span class="tag">WhatsApp</span>
+                <span class="tag">MAX</span>
+              </div>
+            </div>
+            <div class="card-links">
+              <a class="live" href="https://vladlerkin.github.io/chat-poster/">Project Page &rarr;</a>
+              <a href="https://github.com/VladLerkin/chat-poster" target="_blank" rel="noopener">GitHub</a>
+              <a href="https://github.com/VladLerkin/chat-poster/releases/latest" target="_blank" rel="noopener">Releases</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-header">
+                <h3>Hirify Analytics</h3>
+                <span class="lang">Kotlin</span>
+              </div>
+              <p>
+                Cross-platform HR &amp; job market analytics platform with interactive dashboards, trend comparisons, and AI voice filtering across Android, iOS, Desktop, and WebAssembly.
+              </p>
+              <div class="tags">
+                <span class="tag">Compose Multiplatform</span>
+                <span class="tag">Android / iOS</span>
+                <span class="tag">Desktop</span>
+                <span class="tag">Wasm</span>
+                <span class="tag">HR Tech</span>
+              </div>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/VladLerkin/hirify-analytics" target="_blank" rel="noopener">GitHub &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-header">
+                <h3>Job Filter</h3>
+                <span class="lang">Python / TS</span>
+              </div>
+              <p>
+                AI assistant for senior engineers: multi-board scraping (LinkedIn, Upwork, Hirify, FreeHire), LLM enrichment, strict geo/remote eligibility checks, and personalized skills matrix scoring.
+              </p>
+              <div class="tags">
+                <span class="tag">FastAPI</span>
+                <span class="tag">React</span>
+                <span class="tag">Gemini LLM</span>
+                <span class="tag">AI Agents</span>
+              </div>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/VladLerkin/job-filter" target="_blank" rel="noopener">GitHub &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-header">
+                <h3>Job Auto Applier</h3>
+                <span class="lang">JavaScript</span>
+              </div>
+              <p>
+                AI-powered job application autofiller built with Playwright and a Chrome extension. Uses Gemini AI to analyze your resume and automatically complete application forms.
+              </p>
+              <div class="tags">
+                <span class="tag">Playwright</span>
+                <span class="tag">Chrome Extension</span>
+                <span class="tag">Gemini API</span>
+                <span class="tag">Node.js</span>
+              </div>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/VladLerkin/job-auto-applier" target="_blank" rel="noopener">GitHub &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-header">
+                <h3>AI Interview</h3>
+                <span class="lang">TypeScript</span>
+              </div>
+              <p>
+                Interactive AI interview simulator featuring a 3D VRM avatar, real-time voice and lip-sync, LangGraph conversation workflows, and resume-tailored interview questions.
+              </p>
+              <div class="tags">
+                <span class="tag">React</span>
+                <span class="tag">Three.js / VRM</span>
+                <span class="tag">LangGraph</span>
+                <span class="tag">TTS &amp; Lip-Sync</span>
+              </div>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/VladLerkin/ai-interview" target="_blank" rel="noopener">GitHub &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-header">
+                <h3>Family Tree Editor</h3>
+                <span class="lang">Kotlin</span>
+              </div>
+              <p>
+                Cross-platform family tree editor and genealogy assistant with interactive tree visualization and autonomous AI research for Desktop, Android, iOS, and Android TV.
+              </p>
+              <div class="tags">
+                <span class="tag">Compose Multiplatform</span>
+                <span class="tag">AI Agent</span>
+                <span class="tag">Genealogy</span>
+                <span class="tag">Android TV</span>
+              </div>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/VladLerkin/family-tree-editor" target="_blank" rel="noopener">GitHub &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="more-heading">
+        <h2 class="section-title" id="more-heading">Earlier &amp; Backend Projects</h2>
+        <div class="compact-list">
+          <div class="compact-item">
+            <div class="top">
+              <a href="https://github.com/VladLerkin/Web-chat-app-sample-app" target="_blank" rel="noopener">Web-chat-app-sample-app</a>
+              <span class="tag">Java</span>
+            </div>
+            <p>Scalable real-time chat sample built with Spring, WebSockets, Cassandra, Redis, and RabbitMQ.</p>
+          </div>
+
+          <div class="compact-item">
+            <div class="top">
+              <a href="https://github.com/VladLerkin/equipment-backend" target="_blank" rel="noopener">equipment-backend</a>
+              <span class="tag">Java</span>
+            </div>
+            <p>Spring Boot REST backend for equipment management.</p>
+          </div>
+
+          <div class="compact-item">
+            <div class="top">
+              <a href="https://github.com/VladLerkin/equipment-frontend" target="_blank" rel="noopener">equipment-frontend</a>
+              <span class="tag">JavaScript</span>
+            </div>
+            <p>React frontend paired with the Spring Boot equipment backend.</p>
+          </div>
+
+          <div class="compact-item">
+            <div class="top">
+              <a href="https://github.com/VladLerkin/payment-gprc" target="_blank" rel="noopener">payment-gprc</a>
+              <span class="tag">Java</span>
+            </div>
+            <p>gRPC-based payment service prototype in Java.</p>
+          </div>
+
+          <div class="compact-item">
+            <div class="top">
+              <a href="https://github.com/VladLerkin/librarian" target="_blank" rel="noopener">librarian</a>
+              <span class="tag">Java</span>
+            </div>
+            <p>Java library management application.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 Vladislav Iarygin (<a href="https://github.com/VladLerkin" target="_blank" rel="noopener">@VladLerkin</a>)
+    </footer>
+  </div>
+</body>
+</html>
