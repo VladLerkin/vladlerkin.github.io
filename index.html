@@ -287,18 +287,38 @@
       border-radius: 6px;
     }
 
+    .project-page-wrap {
+      margin-bottom: 14px;
+    }
+
+    .project-page-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--green);
+      background: rgba(52, 211, 153, 0.12);
+      border: 1px solid rgba(52, 211, 153, 0.32);
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .project-page-link:hover {
+      background: rgba(52, 211, 153, 0.2);
+      border-color: rgba(52, 211, 153, 0.5);
+      color: var(--green);
+    }
+
     .card-links {
       display: flex;
       gap: 14px;
-      flex-wrap: wrap;
+      flex-wrap: nowrap;
       font-size: 0.9rem;
       font-weight: 500;
       padding-top: 10px;
       border-top: 1px solid var(--border);
-    }
-
-    .card-links a.live {
-      color: var(--green);
     }
 
     .support {
@@ -365,9 +385,11 @@
                 <span class="tag">WhatsApp</span>
                 <span class="tag">MAX</span>
               </div>
+              <div class="project-page-wrap">
+                <a class="project-page-link" href="https://vladlerkin.github.io/chat-poster/">Project Page &rarr;</a>
+              </div>
             </div>
             <div class="card-links">
-              <a class="live" href="https://vladlerkin.github.io/chat-poster/">Project Page &rarr;</a>
               <a href="https://github.com/VladLerkin/chat-poster" target="_blank" rel="noopener">GitHub</a>
               <a href="https://github.com/VladLerkin/chat-poster/blob/main/README.md" target="_blank" rel="noopener">README</a>
               <a href="https://github.com/VladLerkin/chat-poster/releases/latest" target="_blank" rel="noopener">Releases</a>
