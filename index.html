@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Vladislav Iarygin (VladLerkin) — Open-Source Projects &amp; Portfolio</title>
-  <meta name="description" content="Open-source software projects by Vladislav Iarygin (VladLerkin): Chat Poster, Hirify Analytics, Job Filter, Job Auto Applier, AI Interview, and Family Tree Editor." />
-  <meta name="keywords" content="Vladislav Iarygin, VladLerkin, Kotlin Multiplatform, Compose Multiplatform, Chat Poster, Hirify Analytics, Job Filter, Job Auto Applier, AI Interview, Family Tree Editor, open source, GitHub Pages" />
+  <meta name="description" content="Open-source software projects by Vladislav Iarygin (VladLerkin): Chat Poster, AI Interview, Job Filter, Job Auto Applier, Hirify Analytics, and Family Tree Editor." />
   <meta name="author" content="Vladislav Iarygin (VladLerkin)" />
   <meta name="robots" content="index, follow" />
   <meta name="google-site-verification" content="ZrnS8WNjIGjsLw68hrQuG3UxQF6zfqWV7uTOJsyU1FY" />
   <meta name="yandex-verification" content="4e6c457e53fba712" />
   <link rel="canonical" href="https://vladlerkin.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
   <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website" />
@@ -24,58 +24,80 @@
   <meta name="twitter:title" content="Vladislav Iarygin (VladLerkin) — Open-Source Projects" />
   <meta name="twitter:description" content="Chat Poster, Hirify Analytics, Job Filter, Job Auto Applier, AI Interview, Family Tree Editor, and more." />
 
-  <!-- Schema.org: Person + ItemList -->
+  <!-- Schema.org: ProfilePage + Person + Software Projects -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
+    "name": "Vladislav Iarygin (VladLerkin) — Open-Source Projects & Portfolio",
+    "description": "Open-source cross-platform applications, AI-powered developer tools, and distributed backend systems by Vladislav Iarygin.",
     "url": "https://vladlerkin.github.io/",
+    "dateModified": "2026-12-16",
     "mainEntity": {
       "@type": "Person",
       "name": "Vladislav Iarygin",
       "alternateName": "VladLerkin",
-      "url": "https://github.com/VladLerkin",
+      "url": "https://vladlerkin.github.io/",
+      "jobTitle": "Software Engineer",
       "sameAs": [
         "https://github.com/VladLerkin"
       ]
     },
     "hasPart": [
       {
-        "@type": "SoftwareApplication",
+        "@type": ["SoftwareApplication", "SoftwareSourceCode"],
         "name": "Chat Poster",
+        "applicationCategory": "CommunicationApplication",
+        "operatingSystem": "macOS, Windows, Linux, Android",
         "url": "https://vladlerkin.github.io/chat-poster/",
         "codeRepository": "https://github.com/VladLerkin/chat-poster",
+        "programmingLanguage": ["Kotlin", "Go"],
         "description": "Personal cross-platform multi-messenger broadcaster for Telegram, WhatsApp & MAX built with Kotlin Multiplatform and pure Go."
       },
       {
-        "@type": "SoftwareApplication",
-        "name": "Hirify Analytics",
-        "codeRepository": "https://github.com/VladLerkin/hirify-analytics",
-        "description": "Cross-platform HR & job market analytics platform with interactive dashboards, trend comparisons, and AI voice filtering."
-      },
-      {
-        "@type": "SoftwareApplication",
-        "name": "Job Filter",
-        "codeRepository": "https://github.com/VladLerkin/job-filter",
-        "description": "AI assistant for senior devs: multi-board scraping, LLM enrichment, strict geo/remote eligibility checks & personalized skills matrix scoring."
-      },
-      {
-        "@type": "SoftwareApplication",
-        "name": "Job Auto Applier",
-        "codeRepository": "https://github.com/VladLerkin/job-auto-applier",
-        "description": "AI-powered job application autofiller built with Playwright, Chrome Extension, and Gemini AI."
-      },
-      {
-        "@type": "SoftwareApplication",
+        "@type": ["SoftwareApplication", "SoftwareSourceCode"],
         "name": "AI Interview",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
         "url": "https://interview.laparaki.com/",
         "codeRepository": "https://github.com/VladLerkin/ai-interview",
+        "programmingLanguage": ["TypeScript"],
         "description": "Interactive AI interview simulator with a 3D avatar, real-time voice & lip-sync, LangGraph workflows, and resume-tailored questions."
       },
       {
-        "@type": "SoftwareApplication",
+        "@type": ["SoftwareApplication", "SoftwareSourceCode"],
+        "name": "Job Filter",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web, macOS, Windows, Linux",
+        "codeRepository": "https://github.com/VladLerkin/job-filter",
+        "programmingLanguage": ["Python", "TypeScript"],
+        "description": "AI assistant for senior devs: multi-board scraping, LLM enrichment, strict geo/remote eligibility checks & personalized skills matrix scoring."
+      },
+      {
+        "@type": ["SoftwareApplication", "SoftwareSourceCode"],
+        "name": "Job Auto Applier",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web, Chrome",
+        "codeRepository": "https://github.com/VladLerkin/job-auto-applier",
+        "programmingLanguage": ["JavaScript"],
+        "description": "AI-powered job application autofiller built with Playwright, Chrome Extension, and Gemini AI."
+      },
+      {
+        "@type": ["SoftwareApplication", "SoftwareSourceCode"],
+        "name": "Hirify Analytics",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Android, iOS, macOS, Windows, Linux, WebAssembly",
+        "codeRepository": "https://github.com/VladLerkin/hirify-analytics",
+        "programmingLanguage": ["Kotlin"],
+        "description": "Cross-platform HR & job market analytics platform with interactive dashboards, trend comparisons, and AI voice filtering."
+      },
+      {
+        "@type": ["SoftwareApplication", "SoftwareSourceCode"],
         "name": "Family Tree Editor",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "macOS, Windows, Linux, Android, iOS, Android TV",
         "codeRepository": "https://github.com/VladLerkin/family-tree-editor",
+        "programmingLanguage": ["Kotlin"],
         "description": "Cross-platform family tree editor & genealogy assistant with interactive tree visualization and autonomous AI research."
       }
     ]
@@ -256,6 +278,62 @@
       font-weight: 650;
     }
 
+    .card h3 a {
+      color: var(--text);
+    }
+
+    .card h3 a:hover {
+      color: var(--accent-hover);
+    }
+
+    .site-nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 36px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    .site-nav a {
+      color: var(--muted);
+    }
+
+    .site-nav a:hover {
+      color: var(--text);
+    }
+
+    .prose-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+
+    .info-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+
+    .info-card h3 {
+      font-size: 1.05rem;
+      font-weight: 650;
+      margin-bottom: 10px;
+    }
+
+    .info-card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .info-card p + p {
+      margin-top: 10px;
+    }
+
     .lang {
       font-size: 0.78rem;
       padding: 3px 9px;
@@ -358,6 +436,14 @@
 </head>
 <body>
   <div class="container">
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#featured-heading">Featured Projects</a>
+      <a href="#about-heading">About</a>
+      <a href="#stack-heading">Engineering Stack</a>
+      <a href="https://vladlerkin.github.io/chat-poster/">Chat Poster Docs</a>
+      <a href="#support">Support</a>
+    </nav>
+
     <header>
       <div class="badge">Open-Source Portfolio &middot; VladLerkin</div>
       <h1>Vladislav Iarygin</h1>
@@ -376,7 +462,7 @@
           <article class="card">
             <div>
               <div class="card-header">
-                <h3>Chat Poster</h3>
+                <h3><a href="https://vladlerkin.github.io/chat-poster/">Chat Poster</a></h3>
                 <span class="lang">Kotlin / Go</span>
               </div>
               <p>
@@ -392,12 +478,12 @@
             </div>
             <div class="card-footer">
               <div class="project-page-wrap">
-                <a class="project-page-link" href="https://vladlerkin.github.io/chat-poster/">Project Page &rarr;</a>
+                <a class="project-page-link" href="https://vladlerkin.github.io/chat-poster/" aria-label="Chat Poster project page">Project Page &rarr;</a>
               </div>
               <div class="card-links">
-                <a href="https://github.com/VladLerkin/chat-poster" target="_blank" rel="noopener">GitHub</a>
-                <a href="https://github.com/VladLerkin/chat-poster/blob/main/README.md" target="_blank" rel="noopener">README</a>
-                <a href="https://github.com/VladLerkin/chat-poster/releases/latest" target="_blank" rel="noopener">Releases</a>
+                <a href="https://github.com/VladLerkin/chat-poster" target="_blank" rel="noopener" aria-label="Chat Poster on GitHub">GitHub</a>
+                <a href="https://github.com/VladLerkin/chat-poster/blob/main/README.md" target="_blank" rel="noopener" aria-label="Chat Poster README">README</a>
+                <a href="https://github.com/VladLerkin/chat-poster/releases/latest" target="_blank" rel="noopener" aria-label="Chat Poster latest releases">Releases</a>
               </div>
             </div>
           </article>
@@ -405,7 +491,7 @@
           <article class="card">
             <div>
               <div class="card-header">
-                <h3>AI Interview</h3>
+                <h3><a href="https://interview.laparaki.com/" target="_blank" rel="noopener">AI Interview</a></h3>
                 <span class="lang">TypeScript</span>
               </div>
               <p>
@@ -420,11 +506,11 @@
             </div>
             <div class="card-footer">
               <div class="project-page-wrap">
-                <a class="project-page-link" href="https://interview.laparaki.com/" target="_blank" rel="noopener">Project Page &rarr;</a>
+                <a class="project-page-link" href="https://interview.laparaki.com/" target="_blank" rel="noopener" aria-label="AI Interview live project page">Project Page &rarr;</a>
               </div>
               <div class="card-links">
-                <a href="https://github.com/VladLerkin/ai-interview" target="_blank" rel="noopener">GitHub</a>
-                <a href="https://github.com/VladLerkin/ai-interview/blob/main/README.md" target="_blank" rel="noopener">README</a>
+                <a href="https://github.com/VladLerkin/ai-interview" target="_blank" rel="noopener" aria-label="AI Interview on GitHub">GitHub</a>
+                <a href="https://github.com/VladLerkin/ai-interview/blob/main/README.md" target="_blank" rel="noopener" aria-label="AI Interview README">README</a>
               </div>
             </div>
           </article>
@@ -432,7 +518,7 @@
           <article class="card">
             <div>
               <div class="card-header">
-                <h3>Job Filter</h3>
+                <h3><a href="https://github.com/VladLerkin/job-filter" target="_blank" rel="noopener">Job Filter</a></h3>
                 <span class="lang">Python / TS</span>
               </div>
               <p>
@@ -446,16 +532,16 @@
               </div>
             </div>
             <div class="card-links">
-              <a href="https://github.com/VladLerkin/job-filter" target="_blank" rel="noopener">GitHub</a>
-              <a href="https://github.com/VladLerkin/job-filter/blob/main/README.md" target="_blank" rel="noopener">README</a>
-              <a href="https://github.com/VladLerkin/job-filter/releases/latest" target="_blank" rel="noopener">Releases</a>
+              <a href="https://github.com/VladLerkin/job-filter" target="_blank" rel="noopener" aria-label="Job Filter on GitHub">GitHub</a>
+              <a href="https://github.com/VladLerkin/job-filter/blob/main/README.md" target="_blank" rel="noopener" aria-label="Job Filter README">README</a>
+              <a href="https://github.com/VladLerkin/job-filter/releases/latest" target="_blank" rel="noopener" aria-label="Job Filter latest releases">Releases</a>
             </div>
           </article>
 
           <article class="card">
             <div>
               <div class="card-header">
-                <h3>Job Auto Applier</h3>
+                <h3><a href="https://github.com/VladLerkin/job-auto-applier" target="_blank" rel="noopener">Job Auto Applier</a></h3>
                 <span class="lang">JavaScript</span>
               </div>
               <p>
@@ -469,15 +555,15 @@
               </div>
             </div>
             <div class="card-links">
-              <a href="https://github.com/VladLerkin/job-auto-applier" target="_blank" rel="noopener">GitHub</a>
-              <a href="https://github.com/VladLerkin/job-auto-applier/blob/main/README.md" target="_blank" rel="noopener">README</a>
+              <a href="https://github.com/VladLerkin/job-auto-applier" target="_blank" rel="noopener" aria-label="Job Auto Applier on GitHub">GitHub</a>
+              <a href="https://github.com/VladLerkin/job-auto-applier/blob/main/README.md" target="_blank" rel="noopener" aria-label="Job Auto Applier README">README</a>
             </div>
           </article>
 
           <article class="card">
             <div>
               <div class="card-header">
-                <h3>Hirify Analytics</h3>
+                <h3><a href="https://github.com/VladLerkin/hirify-analytics" target="_blank" rel="noopener">Hirify Analytics</a></h3>
                 <span class="lang">Kotlin</span>
               </div>
               <p>
@@ -492,16 +578,16 @@
               </div>
             </div>
             <div class="card-links">
-              <a href="https://github.com/VladLerkin/hirify-analytics" target="_blank" rel="noopener">GitHub</a>
-              <a href="https://github.com/VladLerkin/hirify-analytics/blob/main/README.md" target="_blank" rel="noopener">README</a>
-              <a href="https://github.com/VladLerkin/hirify-analytics/releases/latest" target="_blank" rel="noopener">Releases</a>
+              <a href="https://github.com/VladLerkin/hirify-analytics" target="_blank" rel="noopener" aria-label="Hirify Analytics on GitHub">GitHub</a>
+              <a href="https://github.com/VladLerkin/hirify-analytics/blob/main/README.md" target="_blank" rel="noopener" aria-label="Hirify Analytics README">README</a>
+              <a href="https://github.com/VladLerkin/hirify-analytics/releases/latest" target="_blank" rel="noopener" aria-label="Hirify Analytics latest releases">Releases</a>
             </div>
           </article>
 
           <article class="card">
             <div>
               <div class="card-header">
-                <h3>Family Tree Editor</h3>
+                <h3><a href="https://github.com/VladLerkin/family-tree-editor" target="_blank" rel="noopener">Family Tree Editor</a></h3>
                 <span class="lang">Kotlin</span>
               </div>
               <p>
@@ -515,11 +601,53 @@
               </div>
             </div>
             <div class="card-links">
-              <a href="https://github.com/VladLerkin/family-tree-editor" target="_blank" rel="noopener">GitHub</a>
-              <a href="https://github.com/VladLerkin/family-tree-editor/blob/main/README.md" target="_blank" rel="noopener">README</a>
-              <a href="https://github.com/VladLerkin/family-tree-editor/releases/latest" target="_blank" rel="noopener">Releases</a>
+              <a href="https://github.com/VladLerkin/family-tree-editor" target="_blank" rel="noopener" aria-label="Family Tree Editor on GitHub">GitHub</a>
+              <a href="https://github.com/VladLerkin/family-tree-editor/blob/main/README.md" target="_blank" rel="noopener" aria-label="Family Tree Editor README">README</a>
+              <a href="https://github.com/VladLerkin/family-tree-editor/releases/latest" target="_blank" rel="noopener" aria-label="Family Tree Editor latest releases">Releases</a>
             </div>
           </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="about-heading">
+        <h2 class="section-title" id="about-heading">About &amp; Engineering Philosophy</h2>
+        <div class="prose-grid">
+          <div class="info-card">
+            <h3>Local-First &amp; Cross-Platform</h3>
+            <p>
+              Every desktop and mobile application in this portfolio is designed to run cleanly on your own hardware without mandatory cloud accounts, ads, or telemetry. Using Kotlin Multiplatform and Compose Multiplatform lets a single shared codebase target macOS, Windows, Linux, Android, iOS, Android TV, and WebAssembly.
+            </p>
+            <p>
+              For native protocol handling and concurrency-heavy tasks — such as multi-messenger broadcasting in <a href="https://vladlerkin.github.io/chat-poster/">Chat Poster</a> — pure Go bridges keep deployments self-contained and fast.
+            </p>
+          </div>
+          <div class="info-card">
+            <h3>Practical AI Workflows</h3>
+            <p>
+              Rather than generic chat wrappers, the AI tools here focus on concrete automation and structured workflows: multi-step LangGraph state machines for real-time voice interviews, deterministic eligibility filters paired with LLM scoring for job search, and Playwright-driven form completion.
+            </p>
+            <p>
+              Source code, release binaries, and setup instructions are published openly on GitHub so developers can audit, self-host, or extend any project.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="stack-heading">
+        <h2 class="section-title" id="stack-heading">Engineering Stack</h2>
+        <div class="prose-grid">
+          <div class="info-card">
+            <h3>Client &amp; Multiplatform UI</h3>
+            <p>
+              Kotlin Multiplatform, Jetpack Compose &amp; Compose Multiplatform, React, TypeScript, Three.js / VRM avatars, and WebAssembly for browser-native delivery.
+            </p>
+          </div>
+          <div class="info-card">
+            <h3>Backend, Agents &amp; Automation</h3>
+            <p>
+              Go, Python (FastAPI), Node.js, Java, LangGraph, Gemini API, real-time TTS &amp; lip-sync pipelines, Playwright browser automation, and Chrome Extensions.
+            </p>
+          </div>
         </div>
       </section>
 
